@@ -17,7 +17,7 @@
 > Die Abschnitte unten beschreiben teils noch den Stand bei Vercel (18.11.2026); wo sie Vercel nennen, gilt jetzt das hier Gesagte.
 
 
-stand: 18.11.2026 · gehört zu `site/datenschutz/index.html` (öffentlich unter `/datenschutz/`).
+stand: 01.12.2026 · gehört zu `site/datenschutz/index.html` (öffentlich unter `/datenschutz/`).
 diese datei wird nicht deployt: vercel liefert nur `site/` aus (`.vercelignore` zusätzlich), github pages nimmt sie über `docs/_config.yml` (`exclude`) aus.
 
 ## hosting und auslieferung (ermittelt, nicht aus dem repo ableitbar)
